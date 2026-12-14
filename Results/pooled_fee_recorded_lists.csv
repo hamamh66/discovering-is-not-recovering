@@ -1,0 +1,4 @@
+seed,benign_lists,N_benign,sum_separate,pooled_first_look,pooled_three_looks,N_malicious,sep_mal,pooled_mal,min_Nk,max_Nk
+0,9,29303,7014,480,1440,269212,1233,94,3098,3329
+1,9,27607,7176,480,1440,270912,1233,94,1945,3328
+2,9,28981,7072,479,1437,262614,1233,94,3068,3341

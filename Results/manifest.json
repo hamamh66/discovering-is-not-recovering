@@ -1,0 +1,744 @@
+{
+ "files": [
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/benign_traffic.csv",
+   "sha256": "866083fd18f52b6ddde94e47b4d27925432bb83d5f547868f143d87c50354650",
+   "rows": 49548,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/gafgyt_attacks/combo.csv",
+   "sha256": "99755635b255c1b05f1605259dbbf3f77200fc284930be888d4c3423a95815d9",
+   "rows": 59718,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/gafgyt_attacks/junk.csv",
+   "sha256": "aafbfc32aef267dee69d9937a69e9561a636762a02a19bcbf437812325863842",
+   "rows": 29068,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/gafgyt_attacks/scan.csv",
+   "sha256": "cca1095c1872c20a299fa522987f50bf9ec9828e2bd6983aef604ddc8a8eb2b5",
+   "rows": 29849,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/gafgyt_attacks/tcp.csv",
+   "sha256": "deb5e28f12424c4b8b5fd62706b7609bdaacf38a380b5eb3aa01e292f00af7c1",
+   "rows": 92141,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/gafgyt_attacks/udp.csv",
+   "sha256": "10f3cfff3c04016668a3a4904722bd9a9930bb17fbebaaf3b2dcd4df2b6e7fec",
+   "rows": 105874,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/mirai_attacks/ack.csv",
+   "sha256": "ef411d0b9d9021c209e3c52cf83e3dd628ee3137c370c0a73c741dd3b0375483",
+   "rows": 102195,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/mirai_attacks/scan.csv",
+   "sha256": "33184b64cf3edc279bd8001301409afb1f3b137f380cabf6d8519ee0343d085e",
+   "rows": 107685,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/mirai_attacks/syn.csv",
+   "sha256": "58d4a359b9d0b1bd7f0ce49ba239e18fc0b27a361e8386413a61faec9d99c3e7",
+   "rows": 122573,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/mirai_attacks/udp.csv",
+   "sha256": "bfc623dc77506276ff2af501ce02ecb40f6a6d812c3908fbab0a77776b29a490",
+   "rows": 237665,
+   "sample": 5000
+  },
+  {
+   "gateway": "Danmini_Doorbell",
+   "file": "Danmini_Doorbell/mirai_attacks/udpplain.csv",
+   "sha256": "1f888f66c06dde773e1534cbcf35920717fbf35593583373b365c9b859afff2d",
+   "rows": 81982,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/benign_traffic.csv",
+   "sha256": "87cc2a3d516491e92314d8a515dd2335cfe18c5dbef8a67328d78aed01f4dcfc",
+   "rows": 13113,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/gafgyt_attacks/combo.csv",
+   "sha256": "2d2e95bd76c31d6efc17b47bde802ae711358df6d41e0ba9c19965f6f6dab14f",
+   "rows": 53012,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/gafgyt_attacks/junk.csv",
+   "sha256": "f530a9c8c3582499121595c6bcfd04228dd807e1a20a3a5dcb7ab7c42fd4a258",
+   "rows": 30312,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/gafgyt_attacks/scan.csv",
+   "sha256": "2f4f304637155627a083637e0a0b97dc7077f7ed810fb6f0a93874c629a086a7",
+   "rows": 27494,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/gafgyt_attacks/tcp.csv",
+   "sha256": "0283467266ee6d46d8a9208102246ab48783f47ef9878e5d5a7eb9bcb0a53c3d",
+   "rows": 95021,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/gafgyt_attacks/udp.csv",
+   "sha256": "b03f41406c92f655b517e6839a5dc4036bfd5206a5ee30cb0366cd1f624890a1",
+   "rows": 104791,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/mirai_attacks/ack.csv",
+   "sha256": "1bed3daa5688fcc5ebf3d6b67c51cff43165d45bb97fab76eef0460d3fce5706",
+   "rows": 113285,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/mirai_attacks/scan.csv",
+   "sha256": "504328ca668a7c762f756702f2498f6f6b9c70f68d690454f6198945454da8a0",
+   "rows": 43192,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/mirai_attacks/syn.csv",
+   "sha256": "c7cec6b498eab4a99ff63b4f6ca80fc8a4be433f0a9d282ff9dcb03f1b284cac",
+   "rows": 116807,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/mirai_attacks/udp.csv",
+   "sha256": "db06c4cbdc550727c9f2886767123b3551a41fb85181a264a6193cf49a695e52",
+   "rows": 151481,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ecobee_Thermostat",
+   "file": "Ecobee_Thermostat/mirai_attacks/udpplain.csv",
+   "sha256": "3654c1188fbc2b4c7b59fcc2d06a39042edce949396b2b098f968aadd1b9f341",
+   "rows": 87368,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ennio_Doorbell",
+   "file": "Ennio_Doorbell/benign_traffic.csv",
+   "sha256": "75cc608d3196950ad1cb14fc050babb96098128106b55ed84226e3ea97dba821",
+   "rows": 39100,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ennio_Doorbell",
+   "file": "Ennio_Doorbell/gafgyt_attacks/combo.csv",
+   "sha256": "8d943d53ba021d56721134b0582c9f3ddd2484c8bd7645230abd5a72df29290e",
+   "rows": 53014,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ennio_Doorbell",
+   "file": "Ennio_Doorbell/gafgyt_attacks/junk.csv",
+   "sha256": "5cc1a8a1615a30de172aaa0443d992a93bb32b30e38798a74968c152a8fffc75",
+   "rows": 29797,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ennio_Doorbell",
+   "file": "Ennio_Doorbell/gafgyt_attacks/scan.csv",
+   "sha256": "52e0f81933a4672251a7c62c6bdb67fe49c156245acd4b4ee15f9f2ec06838ae",
+   "rows": 28120,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ennio_Doorbell",
+   "file": "Ennio_Doorbell/gafgyt_attacks/tcp.csv",
+   "sha256": "aebe5ac63d59408112bc292a5480617c02d815723201c94f7b9dad43dce5cf01",
+   "rows": 101536,
+   "sample": 5000
+  },
+  {
+   "gateway": "Ennio_Doorbell",
+   "file": "Ennio_Doorbell/gafgyt_attacks/udp.csv",
+   "sha256": "cd4777ed44ff01eff437dcb3458bec2b8ddb86db58879c32781bcffa384bcd64",
+   "rows": 103933,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/benign_traffic.csv",
+   "sha256": "10a3508cbbbcd6b3e7647e570f0ab9c72f01f05c32660d2f25f537f9d4efe151",
+   "rows": 175240,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/gafgyt_attacks/combo.csv",
+   "sha256": "923377bf736a67973fc4cd6b36455a44d07932b1b3a825d7ac5063069c8227b5",
+   "rows": 58152,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/gafgyt_attacks/junk.csv",
+   "sha256": "3347890c08b2610e8dca0bb58d9406e9727520eb5308af35f1f84e392da7f746",
+   "rows": 28349,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/gafgyt_attacks/scan.csv",
+   "sha256": "8eb3c88639feb9882126097cc743959e20ba59f25a3cdec079159364884bd792",
+   "rows": 27859,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/gafgyt_attacks/tcp.csv",
+   "sha256": "2eca9dc174682ba154b8c311b705b4acf2b0af82ff9c05f51b735416f3e7a315",
+   "rows": 92581,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/gafgyt_attacks/udp.csv",
+   "sha256": "76cceeac5043ca45939381a8d5c97dbcb8bac00d3293408a7cdf5b1cd908b7aa",
+   "rows": 105782,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/mirai_attacks/ack.csv",
+   "sha256": "f78ec751df687bcba48ed79b30b4d945eeeb1d40de6fdf10bd05cbd0a29a4ee9",
+   "rows": 91123,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/mirai_attacks/scan.csv",
+   "sha256": "4ed36577a5e0db1d31b8621dbf3227ae59ce8e674a8d852386e74abbef442513",
+   "rows": 103621,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/mirai_attacks/syn.csv",
+   "sha256": "e715fb18f8d6279dab93760ab30587a595b2f99344fb55d754f250cf48715112",
+   "rows": 118128,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/mirai_attacks/udp.csv",
+   "sha256": "cc1558f17896514d52ac9f23856a9beac0cec8369a2d93d58be99360599455f0",
+   "rows": 217034,
+   "sample": 5000
+  },
+  {
+   "gateway": "Philips_B120N10_Baby_Monitor",
+   "file": "Philips_B120N10_Baby_Monitor/mirai_attacks/udpplain.csv",
+   "sha256": "8562521c9e85353dd32bb1fa616ce4d908a0f4231006c1955cf5a9df0ec195a6",
+   "rows": 80808,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/benign_traffic.csv",
+   "sha256": "521cd6f18ecb53dee6c750b6139a035179109988f75aeb81fa26f549a8084ae8",
+   "rows": 62154,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/gafgyt_attacks/combo.csv",
+   "sha256": "836bd15576c15b64fcfca36720ec3e3929328d6d362cc3cd829336b65aec92e7",
+   "rows": 61380,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/gafgyt_attacks/junk.csv",
+   "sha256": "043ce520adc36255d4f36bde7b243fdf07f2171443c4b11d44ec9894f7ed9dcb",
+   "rows": 30898,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/gafgyt_attacks/scan.csv",
+   "sha256": "7946a18b9336cc719e1658e568b470f46f243a2ec4fafcb2477f23afc76e57a1",
+   "rows": 29297,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/gafgyt_attacks/tcp.csv",
+   "sha256": "bb9233efb3497494fcb71f19199d49ce18b7013f2aa371b92b8d86d91388298a",
+   "rows": 104510,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/gafgyt_attacks/udp.csv",
+   "sha256": "bd9107b757128091288af71a69453136710907cc29f27313801274a0fc79eeaa",
+   "rows": 104011,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/mirai_attacks/ack.csv",
+   "sha256": "3e38fe04f99c69cf7fd24b4ccb0cfa7c411b56cabfbb0d505fe13ce0506c9374",
+   "rows": 60554,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/mirai_attacks/scan.csv",
+   "sha256": "2dcfcad287eff7ce72cc61a2c45e7f0d6888cbfd3eb8d177f59f15360f3e30c5",
+   "rows": 96781,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/mirai_attacks/syn.csv",
+   "sha256": "d49b750bfa9c0178da5c517d180509bdc6a890485c11dbba8029e424ac1869cd",
+   "rows": 65746,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/mirai_attacks/udp.csv",
+   "sha256": "568fc142fd90176ccde0953bc5c272499cf01bf0c268425c18a56591dedac978",
+   "rows": 156248,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_737E_Security_Camera",
+   "file": "Provision_PT_737E_Security_Camera/mirai_attacks/udpplain.csv",
+   "sha256": "32ed5a5e34515d33a42f51132c1e5c03edf08b956f447ce68a7ddc92b5960597",
+   "rows": 56681,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/benign_traffic.csv",
+   "sha256": "f897d6e347bd2cee9518c8aa6cdf873a793d505b341169383b52c7b1402affd3",
+   "rows": 98514,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/gafgyt_attacks/combo.csv",
+   "sha256": "55f4a7c419113e0acd426ae7e5242725b5031e481af2eed9c815bb3be406a666",
+   "rows": 57530,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/gafgyt_attacks/junk.csv",
+   "sha256": "c0b932340fb605b9e50f3d9acd1662995e81c2af127a141e911ee6509d495cad",
+   "rows": 29068,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/gafgyt_attacks/scan.csv",
+   "sha256": "386b1753a817e3fd2241d005a3231703e5494d76e901b5f62f969c6a18ec24d2",
+   "rows": 28397,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/gafgyt_attacks/tcp.csv",
+   "sha256": "311c7d6d76284e3f7767656e9fe44291a6112dc64524c2c0b79475bfa73c1295",
+   "rows": 89387,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/gafgyt_attacks/udp.csv",
+   "sha256": "04b0cba05d2971df748ec742cbdd7dd1969172910cb86aece78fa1dd4f19cfe7",
+   "rows": 104658,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/mirai_attacks/ack.csv",
+   "sha256": "3c514a706e57eae295d23d2cff00f895af9f2148f2f7214578f55b24078c56f9",
+   "rows": 57997,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/mirai_attacks/scan.csv",
+   "sha256": "316919fe2550ffd8fbd1cf9312478f830a34437dae29dd2097cddf5466ab94fb",
+   "rows": 97096,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/mirai_attacks/syn.csv",
+   "sha256": "5c0f18df7d4e50eb72c46bc0ad86d9d0b17cff3daa9c0458003e2f40f1a866c6",
+   "rows": 61851,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/mirai_attacks/udp.csv",
+   "sha256": "c5fe69868536d87b5422e0c04d6f300f026adbb16c6a6797f3dae649a708883d",
+   "rows": 158608,
+   "sample": 5000
+  },
+  {
+   "gateway": "Provision_PT_838_Security_Camera",
+   "file": "Provision_PT_838_Security_Camera/mirai_attacks/udpplain.csv",
+   "sha256": "6bfdf6d88ceeb1a397ab51afad0a372c0c2ac1e7937870946aa1e94e80328562",
+   "rows": 53785,
+   "sample": 5000
+  },
+  {
+   "gateway": "Samsung_SNH_1011_N_Webcam",
+   "file": "Samsung_SNH_1011_N_Webcam/benign_traffic.csv",
+   "sha256": "b2f63cf6a42061de8d44f6d23be92a7e27c8ebb71edda80424b1897de304372f",
+   "rows": 52150,
+   "sample": 5000
+  },
+  {
+   "gateway": "Samsung_SNH_1011_N_Webcam",
+   "file": "Samsung_SNH_1011_N_Webcam/gafgyt_attacks/combo.csv",
+   "sha256": "6571ae13c9eede42ca9f74f552c4599ce8003f37b18018dbd32cbce53a758748",
+   "rows": 58669,
+   "sample": 5000
+  },
+  {
+   "gateway": "Samsung_SNH_1011_N_Webcam",
+   "file": "Samsung_SNH_1011_N_Webcam/gafgyt_attacks/junk.csv",
+   "sha256": "afd30eb66d4a82735a93b3a195412ffcf347710eb6463002984d8d75e4027d3d",
+   "rows": 28305,
+   "sample": 5000
+  },
+  {
+   "gateway": "Samsung_SNH_1011_N_Webcam",
+   "file": "Samsung_SNH_1011_N_Webcam/gafgyt_attacks/scan.csv",
+   "sha256": "7660dca4cbc510a92ae7698b0321bbdd8e7b97eb0f70596291c9ba2f6c302921",
+   "rows": 27698,
+   "sample": 5000
+  },
+  {
+   "gateway": "Samsung_SNH_1011_N_Webcam",
+   "file": "Samsung_SNH_1011_N_Webcam/gafgyt_attacks/tcp.csv",
+   "sha256": "030c8ecec1525308aa533784d8035168b9a136e08e11fbcc104236ee5b2c0c7e",
+   "rows": 97783,
+   "sample": 5000
+  },
+  {
+   "gateway": "Samsung_SNH_1011_N_Webcam",
+   "file": "Samsung_SNH_1011_N_Webcam/gafgyt_attacks/udp.csv",
+   "sha256": "921beb8b9bf270614089eee524d21745787552010e7671330636955923f39aa4",
+   "rows": 110617,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/benign_traffic.csv",
+   "sha256": "6ec7c1a83e1aa0ec510e63721e3e52d5f307b939c3807cd6accd284e8f6f6c43",
+   "rows": 46585,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/gafgyt_attacks/combo.csv",
+   "sha256": "36114961849a84f39f5e0935f97ea67e8e69ccb1da3e01d13cc4cc6ca583215f",
+   "rows": 54283,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/gafgyt_attacks/junk.csv",
+   "sha256": "4b55b24c90399fb51d0578bdc21de6183502b3903f5a215e158e2d1288e6d74b",
+   "rows": 28579,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/gafgyt_attacks/scan.csv",
+   "sha256": "204fadeb472d67e47ecdcad0ad7faf317ef0037ed431cfcd19664704fe575068",
+   "rows": 27825,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/gafgyt_attacks/tcp.csv",
+   "sha256": "8d22555dd7db69573f62f71628b38670df3fb144219d51d97119a82b10235d96",
+   "rows": 88816,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/gafgyt_attacks/udp.csv",
+   "sha256": "83c3ea1de563b44d28c19309928039426b71c26a438c8e571b1281a5c32decfe",
+   "rows": 103720,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/mirai_attacks/ack.csv",
+   "sha256": "30d66df604c4b46b417547d64e9f7e6fb9a1fa04cc4936aa4c2cf56ac9c78273",
+   "rows": 111480,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/mirai_attacks/scan.csv",
+   "sha256": "17c6f5c00cadae95a55fca1a9e2829f3830b1cd8a14970c817a778f4e312a6a8",
+   "rows": 45930,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/mirai_attacks/syn.csv",
+   "sha256": "d233b084dc3d9e508b4302a62094859985300a8dd2f99c41a53414e3ea757171",
+   "rows": 125715,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/mirai_attacks/udp.csv",
+   "sha256": "d79e3ceb3a93bdf758852d2e497128cbe342f3474090b5abfe508dcebdbacbd5",
+   "rows": 151879,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1002_WHT_Security_Camera/mirai_attacks/udpplain.csv",
+   "sha256": "d5427a26d670848be77e1ae9ceeb5aa27e2920c958a9795001887bf3bc7cfcbb",
+   "rows": 78244,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/benign_traffic.csv",
+   "sha256": "0e0f9c19bce92b3ebbf3173baff120d9ac99ffafb207618cbaea3eba53bcfac3",
+   "rows": 19528,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/gafgyt_attacks/combo.csv",
+   "sha256": "3b0e8d6ecfe610a953d700da0e4b170b3a552513ace8c08d5d038169625acee4",
+   "rows": 59398,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/gafgyt_attacks/junk.csv",
+   "sha256": "204e0933db90873f91954de666894a27c78c07d103fba2d1faa1d62d4fc1090f",
+   "rows": 27413,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/gafgyt_attacks/scan.csv",
+   "sha256": "309d2d47b1360589bd3457b1d73033a2b4eeab275599363be01bf0eba909fdd6",
+   "rows": 28572,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/gafgyt_attacks/tcp.csv",
+   "sha256": "22608905531b663482dc45c66d95199a879e006cd171284bf16f7a72bdaf634e",
+   "rows": 98075,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/gafgyt_attacks/udp.csv",
+   "sha256": "0905dbd1ff34eaad2b4e977fe58ffe0e3aab81e79b2499cc295f2cd5e327d607",
+   "rows": 102980,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/mirai_attacks/ack.csv",
+   "sha256": "67434b1b64e3e27fa3415732f749e4b1c4c099485c156f5aca3c7c0790cf4ff9",
+   "rows": 107187,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/mirai_attacks/scan.csv",
+   "sha256": "bc15d2a4833b9f12f51837c6581fb55c6cf8ed13bc8699c77dcd29c3988b359d",
+   "rows": 43674,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/mirai_attacks/syn.csv",
+   "sha256": "9545795b938ef0ad6744154dd47fe7245e16f45aaebb4fa5ed5196859f035498",
+   "rows": 122479,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/mirai_attacks/udp.csv",
+   "sha256": "bb6f6958b74be6a4055f8795950deefcfd41e4447c04ca48555d2adeae5418a3",
+   "rows": 157084,
+   "sample": 5000
+  },
+  {
+   "gateway": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "file": "SimpleHome_XCS7_1003_WHT_Security_Camera/mirai_attacks/udpplain.csv",
+   "sha256": "606bb98a6ffd746e2a33dffc373e8910762f81a90048d2d497a7e0734ed594fb",
+   "rows": 84436,
+   "sample": 5000
+  }
+ ],
+ "features": [
+  "MI_dir_L5_weight",
+  "MI_dir_L5_mean",
+  "MI_dir_L5_variance",
+  "MI_dir_L3_weight",
+  "MI_dir_L3_mean",
+  "MI_dir_L3_variance",
+  "MI_dir_L1_weight",
+  "MI_dir_L1_mean",
+  "MI_dir_L1_variance",
+  "MI_dir_L0.1_weight",
+  "MI_dir_L0.1_mean",
+  "MI_dir_L0.1_variance",
+  "MI_dir_L0.01_weight",
+  "MI_dir_L0.01_mean",
+  "MI_dir_L0.01_variance",
+  "H_L5_weight",
+  "H_L5_mean",
+  "H_L5_variance",
+  "H_L3_weight",
+  "H_L3_mean",
+  "H_L3_variance",
+  "H_L1_weight",
+  "H_L1_mean",
+  "H_L1_variance",
+  "H_L0.1_weight",
+  "H_L0.1_mean",
+  "H_L0.1_variance",
+  "H_L0.01_weight",
+  "H_L0.01_mean",
+  "H_L0.01_variance",
+  "HH_L5_weight",
+  "HH_L5_mean",
+  "HH_L5_std",
+  "HH_L5_magnitude",
+  "HH_L5_radius",
+  "HH_L5_covariance",
+  "HH_L5_pcc",
+  "HH_L3_weight",
+  "HH_L3_mean",
+  "HH_L3_std",
+  "HH_L3_magnitude",
+  "HH_L3_radius",
+  "HH_L3_covariance",
+  "HH_L3_pcc",
+  "HH_L1_weight",
+  "HH_L1_mean",
+  "HH_L1_std",
+  "HH_L1_magnitude",
+  "HH_L1_radius",
+  "HH_L1_covariance",
+  "HH_L1_pcc",
+  "HH_L0.1_weight",
+  "HH_L0.1_mean",
+  "HH_L0.1_std",
+  "HH_L0.1_magnitude",
+  "HH_L0.1_radius",
+  "HH_L0.1_covariance",
+  "HH_L0.1_pcc",
+  "HH_L0.01_weight",
+  "HH_L0.01_mean",
+  "HH_L0.01_std",
+  "HH_L0.01_magnitude",
+  "HH_L0.01_radius",
+  "HH_L0.01_covariance",
+  "HH_L0.01_pcc",
+  "HH_jit_L5_weight",
+  "HH_jit_L5_mean",
+  "HH_jit_L5_variance",
+  "HH_jit_L3_weight",
+  "HH_jit_L3_mean",
+  "HH_jit_L3_variance",
+  "HH_jit_L1_weight",
+  "HH_jit_L1_mean",
+  "HH_jit_L1_variance",
+  "HH_jit_L0.1_weight",
+  "HH_jit_L0.1_mean",
+  "HH_jit_L0.1_variance",
+  "HH_jit_L0.01_weight",
+  "HH_jit_L0.01_mean",
+  "HH_jit_L0.01_variance",
+  "HpHp_L5_weight",
+  "HpHp_L5_mean",
+  "HpHp_L5_std",
+  "HpHp_L5_magnitude",
+  "HpHp_L5_radius",
+  "HpHp_L5_covariance",
+  "HpHp_L5_pcc",
+  "HpHp_L3_weight",
+  "HpHp_L3_mean",
+  "HpHp_L3_std",
+  "HpHp_L3_magnitude",
+  "HpHp_L3_radius",
+  "HpHp_L3_covariance",
+  "HpHp_L3_pcc",
+  "HpHp_L1_weight",
+  "HpHp_L1_mean",
+  "HpHp_L1_std",
+  "HpHp_L1_magnitude",
+  "HpHp_L1_radius",
+  "HpHp_L1_covariance",
+  "HpHp_L1_pcc",
+  "HpHp_L0.1_weight",
+  "HpHp_L0.1_mean",
+  "HpHp_L0.1_std",
+  "HpHp_L0.1_magnitude",
+  "HpHp_L0.1_radius",
+  "HpHp_L0.1_covariance",
+  "HpHp_L0.1_pcc",
+  "HpHp_L0.01_weight",
+  "HpHp_L0.01_mean",
+  "HpHp_L0.01_std",
+  "HpHp_L0.01_magnitude",
+  "HpHp_L0.01_radius",
+  "HpHp_L0.01_covariance",
+  "HpHp_L0.01_pcc"
+ ]
+}

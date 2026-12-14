@@ -1,0 +1,10 @@
+shared_source_files,gateway,rows,signatures,D_exact,conflicting_signatures,learn_rows,test_rows,learn_benign,learn_malicious,test_benign,test_malicious,cross_partition_signatures,two_class_support
+11,Danmini_Doorbell,55000,54814,54610.8,0,38608,16392,3504,35104,1496,14896,0,True
+11,Ecobee_Thermostat,55000,54959,54918.1,0,38457,16543,3499,34958,1501,15042,0,True
+6,Ennio_Doorbell,30000,29840,29638.4,0,20893,9107,3493,17400,1507,7600,0,True
+11,Philips_B120N10_Baby_Monitor,55000,54950,54900.2,0,38442,16558,3469,34973,1531,15027,0,True
+11,Provision_PT_737E_Security_Camera,55000,54881,54755.1,0,38401,16599,3452,34949,1548,15051,0,True
+11,Provision_PT_838_Security_Camera,55000,54949,54898.2,0,38678,16322,3481,35197,1519,14803,0,True
+6,Samsung_SNH_1011_N_Webcam,30000,29945,29890.4,0,21013,8987,3519,17494,1481,7506,0,True
+11,SimpleHome_XCS7_1002_WHT_Security_Camera,55000,54900,54792.8,0,38444,16556,3521,34923,1479,15077,0,True
+11,SimpleHome_XCS7_1003_WHT_Security_Camera,55000,54831,54622.6,0,38602,16398,3526,35076,1474,14924,0,True

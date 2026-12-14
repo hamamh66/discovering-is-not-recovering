@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Discovering Is Not Recovering: risk-controlled auditing of unseen attacks at IoT gateways"
+authors:
+  - family-names: Hamam
+    given-names: Habib
+    affiliation: "Université de Moncton"
+    orcid: "https://orcid.org/0000-0002-5320-1012"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/hamamh66/discovering-is-not-recovering"

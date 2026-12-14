@@ -1,0 +1,87 @@
+{
+ "proposed": {
+  "f1": 0.9971774007862361,
+  "ref": 0.9971566061628435,
+  "labels": {
+   "init": 180,
+   "train": 12600,
+   "audit": 1233
+  },
+  "ref_labels": {
+   "init": 180,
+   "train": 12600,
+   "audit": 1233
+  },
+  "same_trace": false,
+  "bytes": 5244,
+  "ref_bytes": 5244
+ },
+ "audit_labels_only": {
+  "f1": 0.9972631224777948,
+  "ref": 0.9972631224777948,
+  "labels": {
+   "init": 180,
+   "train": 12600,
+   "audit": 1233
+  },
+  "ref_labels": {
+   "init": 180,
+   "train": 12600,
+   "audit": 1233
+  },
+  "same_trace": false,
+  "bytes": 5244,
+  "ref_bytes": 5244
+ },
+ "entropy_only": {
+  "f1": 0.9942068960558124,
+  "ref": 0.9920731853132663,
+  "labels": {
+   "init": 180,
+   "train": 12550,
+   "audit": 1507
+  },
+  "ref_labels": {
+   "init": 180,
+   "train": 12550,
+   "audit": 1644
+  },
+  "same_trace": false,
+  "bytes": 5224,
+  "ref_bytes": 5224
+ },
+ "diversity_only": {
+  "f1": 0.9981809075048135,
+  "ref": 0.9981368003480284,
+  "labels": {
+   "init": 180,
+   "train": 14150,
+   "audit": 1233
+  },
+  "ref_labels": {
+   "init": 180,
+   "train": 14150,
+   "audit": 1233
+  },
+  "same_trace": false,
+  "bytes": 5852,
+  "ref_bytes": 5852
+ },
+ "reserve_direct": {
+  "f1": 0.9972005465781688,
+  "ref": 0.9972220748647946,
+  "labels": {
+   "init": 180,
+   "train": 15350,
+   "audit": 0
+  },
+  "ref_labels": {
+   "init": 180,
+   "train": 15350,
+   "audit": 0
+  },
+  "same_trace": false,
+  "bytes": 6236,
+  "ref_bytes": 6236
+ }
+}

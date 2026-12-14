@@ -1,0 +1,44 @@
+{
+ "partition": {
+  "rows": 78810,
+  "learn": 56249,
+  "test": 22561,
+  "removed_test_duplicates": 397,
+  "per_category": {
+   "Benign": {
+    "learn": 6978,
+    "test": 2928
+   },
+   "DDoS": {
+    "learn": 7039,
+    "test": 2741
+   },
+   "DoS": {
+    "learn": 7082,
+    "test": 2691
+   },
+   "Mirai": {
+    "learn": 6996,
+    "test": 2899
+   },
+   "Recon": {
+    "learn": 7039,
+    "test": 2846
+   },
+   "Spoofing": {
+    "learn": 7104,
+    "test": 2709
+   },
+   "Web": {
+    "learn": 6977,
+    "test": 2878
+   },
+   "BruteForce": {
+    "learn": 7034,
+    "test": 2869
+   }
+  },
+  "within_learn_duplicate_rows": 531
+ },
+ "skipped": []
+}

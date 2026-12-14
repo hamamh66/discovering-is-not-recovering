@@ -1,0 +1,13 @@
+{
+ "K": 9,
+ "T": 58,
+ "cached": {
+  "proposal": 66,
+  "grant": 58
+ },
+ "full": {
+  "proposal": 522,
+  "grant": 58
+ },
+ "identical": true
+}

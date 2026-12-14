@@ -1,0 +1,8 @@
+{
+  "title": "Discovering Is Not Recovering: risk-controlled auditing of unseen attacks at IoT gateways",
+  "upload_type": "software",
+  "description": "Code, results and analytical tables for risk-controlled random auditing of unseen attacks at IoT gateways: exact discovery guarantees, discovery-recovery decomposition, and experiments on N-BaIoT and CICIoT2023.",
+  "creators": [{"name": "Hamam, Habib", "affiliation": "Université de Moncton", "orcid": "0000-0002-5320-1012"}],
+  "license": "MIT",
+  "keywords": ["IoT security", "intrusion detection", "unseen attacks", "random audit", "N-BaIoT", "CICIoT2023"]
+}
