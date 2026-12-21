@@ -1,6 +1,7 @@
-numpy
-pandas
+numpy==2.3.5
 scipy
-scikit-learn
+pandas
 matplotlib
+Jinja2
 reportlab
+scikit-learn
