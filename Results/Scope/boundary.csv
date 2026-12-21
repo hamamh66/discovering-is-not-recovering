@@ -1,0 +1,4 @@
+draws,trials,fixed_false,adaptive_naive_false,adaptive_split_false
+600,100000,394,1980,0
+900,100000,195,951,127
+1200,100000,184,898,75
